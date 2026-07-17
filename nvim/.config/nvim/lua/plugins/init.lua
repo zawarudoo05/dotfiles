@@ -511,6 +511,15 @@ return {
     { "ThePrimeagen/vim-be-good" },
 
     -- Upgrades default vim.ui interfaces (code actions, inputs) to Telescope
+    -- {
+    --     "stevearc/dressing.nvim",
+    --     opts = {
+    --         select = {
+    --             backend = { "telescope", "fzf_lua", "builtin" },
+    --             telescope = require("telescope.themes").get_dropdown({}),
+    --         },
+    --     },
+    -- }
     {
         "stevearc/dressing.nvim",
         opts = {
