@@ -64,8 +64,31 @@ local capabilities = has_cmp
 --        capabilities = capabilities,
 --    })
 --end
+
+-- PHP LSP
 vim.lsp.config("phpactor", {
     capabilities = capabilities,
 })
 
 vim.lsp.enable("phpactor")
+
+-- Python LSP (basedpyright)
+vim.lsp.config("basedpyright", {
+    capabilities = capabilities,
+    settings = {
+        basedpyright = {
+            analysis = {
+                autoSearchPaths = true,
+                useLibraryCodeForTypes = true,
+                diagnosticMode = "openFilesOnly", -- keeps RAM usage extremely low
+            },
+        },
+    },
+})
+vim.lsp.enable("basedpyright")
+
+-- Python Linter / Formatter (Ruff)
+vim.lsp.config("ruff", {
+    capabilities = capabilities,
+})
+vim.lsp.enable("ruff")
