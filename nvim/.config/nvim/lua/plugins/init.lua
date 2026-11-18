@@ -30,7 +30,7 @@ return {
     },
 
     --onedark theme 
-    --{
+    -- {
     --    "navarasu/onedark.nvim",
     --    priority = 1000, -- make sure to load this before all the other start plugins
     --    config = function()
@@ -39,7 +39,7 @@ return {
     --        }
     --        require('onedark').load()
     --    end
-    --},
+    -- },
     
     -- Status line
     {
@@ -84,6 +84,7 @@ return {
             -- Keymaps
             vim.keymap.set('n', '<C-f>', builtin.find_files, {desc="Find Files"})
             vim.keymap.set('n', '<C-g>', builtin.live_grep, {desc="Grep Text in Project"})
+            vim.keymap.set('n', '<C-e>', builtin.buffers, {desc="Find in Buffers"})
         end,
     },
     -- Treesitter
